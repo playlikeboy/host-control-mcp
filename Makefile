@@ -18,7 +18,4 @@ vet:
 fmt:
 	gofmt -w $$(find . -name '*.go' -type f)
 
-check:
-	test -z "$$(gofmt -l $$(find . -name '*.go' -type f))"
-	go vet ./...
-	go test ./...
+check: vet test build

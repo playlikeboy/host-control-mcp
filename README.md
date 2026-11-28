@@ -112,6 +112,8 @@ Authorization: Bearer <your-token>
 
 The unauthenticated `/healthz` endpoint returns only a basic health status.
 
+For a dedicated long-running service, see the [systemd installation guide](docs/INSTALLATION.md).
+
 ## Command profiles
 
 A profile must be explicitly enabled in the host-owned YAML configuration. Example:
@@ -144,6 +146,7 @@ make build
 See:
 - [Architecture](docs/ARCHITECTURE.md)
 - [Security](docs/SECURITY.md)
+- [Installation](docs/INSTALLATION.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Contributing](CONTRIBUTING.md)
 

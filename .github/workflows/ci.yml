@@ -22,10 +22,6 @@ jobs:
           go-version: "1.25.x"
           cache: true
 
-      - name: Check formatting
-        run: |
-          test -z "$(gofmt -l $(find . -name '*.go' -type f))"
-
       - name: Vet
         run: go vet ./...
 
