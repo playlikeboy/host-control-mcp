@@ -1,0 +1,19 @@
+server:
+  transport: stdio
+  listen_addr: "127.0.0.1:8787"
+  endpoint: "/mcp"
+  tls_cert: ""
+  tls_key: ""
+
+security:
+  token_env: HOST_CONTROL_TOKEN
+
+execution:
+  enabled: false
+  timeout_seconds: 10
+  max_output_bytes: 65536
+  profiles: []
+
+audit:
+  # Empty uses ~/.local/state/host-control-mcp/audit.jsonl
+  path: ""
